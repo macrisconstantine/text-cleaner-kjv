@@ -5,7 +5,9 @@ import time
 import os
 
 urls = [
-    # Paste
+    # Paste your own list of URLs here
+    # The ones used initially are the books of the old
+
     # 'https://quod.lib.umich.edu/cgi/k/kjv/kjv-idx?type=DIV1&byte=1477',
     # 'https://quod.lib.umich.edu/cgi/k/kjv/kjv-idx?type=DIV1&byte=220736',
     # 'https://quod.lib.umich.edu/cgi/k/kjv/kjv-idx?type=DIV1&byte=407964',
