@@ -6,7 +6,7 @@ import os
 
 urls = [
     # Paste your own list of URLs here
-    # The ones used initially are the books of the old testament from Genesis to Daniel in KJV
+    # The ones used for this script initially were the books of the old testament from Genesis to Daniel in KJV
 
     # 'https://quod.lib.umich.edu/cgi/k/kjv/kjv-idx?type=DIV1&byte=1477',
     # 'https://quod.lib.umich.edu/cgi/k/kjv/kjv-idx?type=DIV1&byte=220736',
@@ -37,6 +37,7 @@ urls = [
     # 'https://quod.lib.umich.edu/cgi/k/kjv/kjv-idx?type=DIV1&byte=3297390'
 ]
 
+# The whole list of 
 books = ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 
     'joshua', 'judges', 'ruth', '1 samuel', '2 samuel', 
     '1 kings', '2 kings', '1 chronicles', '2 chronicles', 
