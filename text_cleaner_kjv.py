@@ -37,7 +37,7 @@ urls = [
     # 'https://quod.lib.umich.edu/cgi/k/kjv/kjv-idx?type=DIV1&byte=3297390'
 ]
 
-# The whole list of 
+# The whole list of books/chapters/texts to be merged/cleaned 
 books = ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 
     'joshua', 'judges', 'ruth', '1 samuel', '2 samuel', 
     '1 kings', '2 kings', '1 chronicles', '2 chronicles', 
