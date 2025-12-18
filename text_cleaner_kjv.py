@@ -50,9 +50,10 @@ books = ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy',
 # Create a scraper instance
 scraper = cloudscraper.create_scraper() 
 
-# Define the regex pattern(s)
+# Define the regex pattern(s) you would like cleaned/replaced
 bracket_num_pattern = r'\[\d+\]'
 
+# 
 def save_books():
     for i, url in enumerate(urls):
         try:
