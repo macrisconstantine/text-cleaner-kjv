@@ -53,7 +53,7 @@ scraper = cloudscraper.create_scraper()
 # Define the regex pattern(s) you would like cleaned/replaced
 bracket_num_pattern = r'\[\d+\]'
 
-# 
+# Main function for scraping the pages for text and cleaning/saving the result
 def save_books():
     for i, url in enumerate(urls):
         try:
