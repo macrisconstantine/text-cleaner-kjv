@@ -55,8 +55,10 @@ bracket_num_pattern = r'\[\d+\]'
 
 # Main function for scraping the pages for text and cleaning/saving the result
 def save_books():
+    # Loop through URLs with an incrementing index as well
     for i, url in enumerate(urls):
         try:
+            # Simply output user feedback to show why there is a pause before scraping each page
             print(f"Bypassing protection for {books[i]}...")
             
             # Use scraper instead of requests
