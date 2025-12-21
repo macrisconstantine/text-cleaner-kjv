@@ -65,12 +65,15 @@ def save_books():
             response = scraper.get(url)
             soup = BeautifulSoup(response.text, 'html.parser')
             
-            # Target the specific Bible text area to avoid junk
+            # Target the specifically targetted text area to avoid junk
             # On this site, the text is usually inside a <div id="maincontent">
             content = soup.find('div', id='maincontent')
             raw_text = content.get_text() if content else soup.get_text()
 
+            # Name the book in order according to the list
             book_name = books[i]
+
+            # Name and save the cleaned text ()
             output_filename = book_name + '_cleaned.txt'
             
             with open(output_filename, 'w', encoding='utf-8') as outfile:
