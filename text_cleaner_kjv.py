@@ -73,7 +73,8 @@ def save_books():
             # Name the book in order according to the list
             book_name = books[i]
 
-            # Name and save the cleaned text ()
+            # Name and save the cleaned text (this can be run independently of the second function if the user
+            # want the files to be)
             output_filename = book_name + '_cleaned.txt'
             
             with open(output_filename, 'w', encoding='utf-8') as outfile:
