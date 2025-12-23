@@ -74,9 +74,10 @@ def save_books():
             book_name = books[i]
 
             # Name and save the cleaned text (this can be run independently of the second function if the user
-            # want the files to be)
+            # wants the files to be saved individually)
             output_filename = book_name + '_cleaned.txt'
             
+            # Open the file and clean/replaced the desired regex patterns in the text
             with open(output_filename, 'w', encoding='utf-8') as outfile:
                 for line in raw_text.splitlines():
                     # Apply your regex
