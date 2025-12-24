@@ -77,16 +77,16 @@ def save_books():
             # wants the files to be saved individually)
             output_filename = book_name + '_cleaned.txt'
             
-            # Open the file and clean/replaced the desired regex patterns in the text
+            # Open the file and clean/replaced the desired regex patterns in the text line by line
             with open(output_filename, 'w', encoding='utf-8') as outfile:
                 for line in raw_text.splitlines():
                     # Apply your regex
                     line = re.sub(bracket_num_pattern, '', line)
                     cleaned_line = re.sub(r'\s+', ' ', line).strip()
-                    
+                    # Add the line to the file
                     if cleaned_line:
                         outfile.write(cleaned_line + '\n')
-            
+            #
             print(f"Done: {output_filename}")
             
             # Be nice to the server so they don't hard-block your IP
